@@ -1,6 +1,9 @@
+
 MIT License
 
-Copyright (c) 2025 Yuan-Te, Wang
+Project: STM32 NUCLEO-F429ZI RTOS RFID, OLED & MAX7219 Display Project
+Copyright (c) 2025 Yuan-Te Wang
+
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +22,16 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+
+---
+
+Third-party and component licenses:
+
+- u8g2 graphics library: Apache License 2.0 (see Hardware/u8g2/LICENSE.txt)
+- STM32 HAL/LL drivers: STMicroelectronics license (see Drivers/STM32F4xx_HAL_Driver/LICENSE.txt)
+- FreeRTOS: MIT License (see Drivers/CMSIS/RTOS/LICENSE.txt or official FreeRTOS site)
+- MAX7219 driver code: MIT License (see Hardware/max7219/LICENSE.txt unless otherwise stated)
+- MFRC522 driver: MIT License (see Hardware/rc522/LICENSE.txt unless otherwise stated)
+
+Please refer to each component's directory for detailed license information and retain all third-party LICENSE files in your distribution.
