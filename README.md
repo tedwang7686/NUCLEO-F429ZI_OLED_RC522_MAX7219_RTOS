@@ -10,7 +10,7 @@ This project demonstrates a professional, modular RTOS application for the STM32
 - **Hardware**
    - STM32 NUCLEO-F429ZI
    - MFRC522 RFID module (SPI)
-   - OLED 128x64 (I2C, PB8/PB9, u8g2)
+   - OLED 128x64 (I2C, SCL→PF1, SDA→PF0, u8g2)
    - MAX7219 8-digit 7-segment display (SPI)
 - **Software**
    - STM32 HAL, FreeRTOS (CMSIS-RTOS v2)
@@ -62,7 +62,6 @@ NUCLEO-F429ZI_OLED_RC522_MAX7219_RTOS/
       - MISO → PA6
       - MOSI → PA7
       - CS   → PF12
-   - 4.7kΩ pull-up resistors required on SCL/SDA
 2. **Development Environment**
    - Keil uVision
    - Use STM32CubeMX to verify SPI/I2C/FreeRTOS configuration
